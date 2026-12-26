@@ -18,3 +18,5 @@ model.fit(x_train,y_train)
 prediction = model.predict(x_test)
 print(f"model accuracy: {accuracy_score(y_test, prediction)* 100:2f}%")
 
+
+
